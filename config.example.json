@@ -1,0 +1,73 @@
+{
+  "provider": {
+    "name": "Your Name",
+    "business_name": "Your Business Name",
+    "abn": "00 000 000 000",
+    "address": "1 Example Street, Suburb STATE 0000",
+    "email": "you@example.com",
+    "phone": "0400 000 000",
+    "ndis_registration_number": null,
+    "gst_registered": false
+  },
+  "bank": {
+    "account_name": "Your Name",
+    "bsb": "000-000",
+    "account_number": "00000000"
+  },
+  "invoice_settings": {
+    "number_prefix": "INV-",
+    "next_number": 1,
+    "payment_terms_days": 14
+  },
+  "clients": [
+    {
+      "id": "client_a",
+      "name": "Example Client A",
+      "ndis_number": "000000001",
+      "management_type": "plan_managed",
+      "invoice_to_name": "Example Plan Manager",
+      "invoice_to_email": "accounts@example.com",
+    },
+    {
+      "id": "client_b",
+      "name": "Example Client B",
+      "ndis_number": "000000002",
+      "management_type": "self_managed",
+      "invoice_to_name": "Example Client B",
+      "invoice_to_email": "clientb@example.com",
+    },
+    {
+      "id": "client_c",
+      "name": "Example Client C",
+      "ndis_number": "000000003",
+      "management_type": "plan_managed",
+      "invoice_to_name": "Another Plan Manager",
+      "invoice_to_email": "invoices@example.com",
+    }
+  ],
+  "rates": {
+    "effective_from": "2027-01-01",
+    "provider_type": "unregistered",
+    "region": "national",
+    "self_care": {
+      "weekday_daytime": { "code": "01_011_0107_1_1", "per_hour": 69.17 },
+      "weekday_evening": { "code": "01_015_0107_1_1", "per_hour": 76.21 },
+      "weekday_night":   { "code": "01_002_0107_1_1", "per_hour": 77.62 },
+      "saturday":        { "code": "01_013_0107_1_1", "per_hour": 97.33 },
+      "sunday":          { "code": "01_014_0107_1_1", "per_hour": 125.49 },
+      "public_holiday":  { "code": "01_012_0107_1_1", "per_hour": 153.65 },
+      "sleepover":       { "code": "01_010_0107_1_1", "each": 293.08 }
+    },
+    "community_access": {
+      "weekday_daytime": { "code": "04_104_0125_6_1", "per_hour": 58.86 },
+      "weekday_evening": { "code": "04_103_0125_6_1", "per_hour": 64.86 },
+      "saturday":        { "code": "04_105_0125_6_1", "per_hour": 82.83 },
+      "sunday":          { "code": "04_106_0125_6_1", "per_hour": 106.80 },
+      "public_holiday":  { "code": "04_102_0125_6_1", "per_hour": 130.77 }
+    },
+    "travel": {
+      "provider_travel_per_km": 0.99,
+      "activity_transport_per_km": 0.99
+    }
+  }
+}
