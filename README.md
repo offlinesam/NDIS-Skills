@@ -11,10 +11,10 @@ Support workers often finish a shift and then face more work: writing up notes, 
 Many cloud AI tools send what you type to someone else's servers. NDIS shift notes can include sensitive health and disability details, so this tool is designed to use a local AI model.
 
 ### Planned features
-[/] Invoices: turn daily shift notes into invoices
-[/] Monthly reporting: add each shift to a monthly report file
-[ ] Travel log: record work travel in a tax spreadsheet
-[ ] Receipts: add receipt details to the same spreadsheet
+- [/] Invoices: turn daily shift notes into invoices
+- [/] Monthly reporting: add each shift to a monthly report file
+- [ ] Travel log: record work travel in a tax spreadsheet
+- [ ] Receipts: add receipt details to the same spreadsheet
 
 ### How it will work
 After a shift, the support worker writes their daily notes (**/NDIS-Skills/Human/Shift-Note.md).
